@@ -68,6 +68,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Gov.uk Verify](https://www.gov.uk/government/publications/introducing-govuk-verify) – UK digital identity verification service.
 - [eIDAS](https://ec.europa.eu/digital-building-blocks/wikis/display/DIGITAL/eIDAS) – EU regulation for electronic identification and trust services.
 - [MOSIP](https://www.mosip.io/) – Modular open source identity platform for national digital ID systems.
+- [secuveri](https://secuveri.com/) – Identity and age verification API from Switzerland, including over-18 checks with the Swiss E-ID wallet swiyu (public beta).
 
 ## Citizen Engagement
 
