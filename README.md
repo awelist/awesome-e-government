@@ -98,10 +98,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Civic Tech](https://github.com/awelist/awesome-civic-tech)** – Projects using tech to improve civic life and government.
-- **[Awesome Open Governance](https://github.com/awelist/awesome-open-governance)** – APIs, tools, and projects for transparent governance.
-- **[Awesome Open Data](https://github.com/awelist/awesome-open-data)** – High-quality open data resources and platforms.
-- **[Awesome Political Science](https://github.com/awelist/awesome-political-science)** – Academic and applied political science resources.
+- [Awesome Civic Tech](https://github.com/awelist/awesome-civic-tech) – Projects using tech to improve civic life and government.
+- [Awesome Open Governance](https://github.com/awelist/awesome-open-governance) – APIs, tools, and projects for transparent governance.
+- [Awesome Open Data](https://github.com/awelist/awesome-open-data) – High-quality open data resources and platforms.
+- [Awesome Political Science](https://github.com/awelist/awesome-political-science) – Academic and applied political science resources.
 
 ## Contribute
 
